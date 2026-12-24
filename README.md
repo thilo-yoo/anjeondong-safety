@@ -96,6 +96,42 @@ Legal framing in the original report leans on existing ordinances (construction 
 
 ---
 
+## 2026-12 follow-up: the omniphobic coating was tested, and the off-the-shelf route failed
+
+This repository was written in 2026-07, while the omniphobic lenticular panel was
+still a design proposal. It was afterwards carried into a separate single-author
+coursework project (colloid & interface engineering, 2026-2) that built specimens
+and measured them. **The result contradicts the optimistic reading of the concept
+below, so it is recorded here rather than left in a private folder.**
+
+| Claim as written in 2026-07 | What the 2026-12 experiment found |
+|---|---|
+| Omniphobic coating keeps a lenticular panel legible under street soiling | **Not achieved with commercial flat-surface coating (n = 1).** Oil wetted the grooves between the lenses instead of beading off. |
+| Coating can only help | **Water performed worse on the coated face than on the bare one**: droplets held their shape and each one acted as a second lens, degrading the angular image. |
+| Panel geometry is a free parameter | Geometry sets a hard entry condition. At 40 LPI (pitch 635 µm, groove depth 203 µm, half-angle φ = 65.1°), holding a Cassie–Baxter state needs an intrinsic contact angle **θc ≥ 114.9°**, which the commercial coating did not reach on this geometry. |
+
+What the calculation says could work, and has **not** been built: a shallowly
+embedded SiO₂ nanosphere texture (36 nm spheres, 90 nm spacing, embedment 0.2a)
+holds the air layer for both water and oil on paper — apparent angle θ* 132–137°,
+breakthrough pressure 2.6–3.8× the flat case. **Calculated only. No specimen, no
+durability test** (rain, wiper, washing). Treat it as a hypothesis, not a solution.
+
+Limits that bound every number above, stated so they are not read past:
+- One specimen per condition (n = 1). Results are a direction, not a measurement.
+- The lens radius R = 350 µm is an **assumption** — the vendor does not publish it;
+  the geometry only constrains R ≥ 317.5 µm. Intrinsic contact angles of the
+  specimens were likewise not measured directly.
+- The oil test was run without the nano-repellent product, so it tests the plain
+  commercial coating only.
+- Reviewing faculty noted that any such coating has to be applied **inside the
+  lenticular manufacturing process**, not onto a finished sheet; that constraint
+  is not reflected in the 2026-07 concept drawings in this repository.
+
+Nothing in `assets/visuals/` has been changed — those stills are the 2026-07
+proposal as submitted, and are kept as a record of it.
+
+---
+
 ## Status & non-claims
 
 | Is | Is not |
@@ -104,6 +140,7 @@ Legal framing in the original report leans on existing ordinances (construction 
 | Design + visual system archive for reuse | Full engineering drawings / certified materials package |
 | Map **concept** (AnjeonDong) | Live Naver/Kakao integration |
 | Academic notes on lenticular use-cases | Peer-reviewed paper |
+| Concept art for an omniphobic panel | A working omniphobic panel — see the 2026-12 follow-up above |
 
 Team context (from report draft): safety team under the Dongjak university policy idea league; contribution includes lenticular/PETG two-track design and visualization work (Thilo Yoo / 유병철).
 
